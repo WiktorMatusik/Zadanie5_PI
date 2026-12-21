@@ -1,0 +1,203 @@
+\doxysection{benchmark Namespace Reference}
+\hypertarget{namespacebenchmark}{}\label{namespacebenchmark}\index{benchmark@{benchmark}}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+str \doxymbox{\hyperlink{namespacebenchmark_a9e22a17a38c1ac3f192b4d23ed93cd0b}{EXECUTABLE}} = r"{}.\textbackslash{}calc\+\_\+pi.\+exe"{}
+\begin{DoxyCompactList}\small\item\em Ścieżka do pliku wykonywalnego obliczającego liczbę Pi. \end{DoxyCompactList}\item 
+list \doxymbox{\hyperlink{namespacebenchmark_a17cdbd2f98096d2f12afb6aff3ed8932}{DIVISIONS}} = \+[100\+\_\+000\+\_\+000, 1\+\_\+000\+\_\+000\+\_\+000, 3\+\_\+000\+\_\+000\+\_\+000]
+\begin{DoxyCompactList}\small\item\em Lista badanych liczb podziałów (przedziałów całkowania). \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{namespacebenchmark_a200781ff4de0c39290b64c8229ef1446}{THREADS}} = list(range(1, 51))
+\begin{DoxyCompactList}\small\item\em Lista testowanych liczb wątków (od 1 do 50). \end{DoxyCompactList}\item 
+dict \doxymbox{\hyperlink{namespacebenchmark_a562b09e29ef75ff9d31bb1dc397eae62}{results}} = \{\}
+\begin{DoxyCompactList}\small\item\em Słownik przechowujący zmierzone czasy wykonania dla każdej liczby podziałów. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{namespacebenchmark_a602091cfc43d96f7c27546b8ac83424b}{newline}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_ab7444d080d4727ea17a30a0ad9b86890}{writer}} = csv.\+writer(csvfile)
+\item 
+list \doxymbox{\hyperlink{namespacebenchmark_a37d0aadaa2f60bfb3f7262db942583a7}{times}} = \+[$\,$]
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_ad5a4ee67d59b4c8a567f794f161e474e}{proc}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_a6afa5d1e4d0c886104226440e8699c9e}{output}} = proc.\+stdout
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_acf47b316c4258e7cd210859f0e758717}{time\+\_\+match}} = re.\+search(r"{}\+Czas \textbackslash{}\+[s\textbackslash{}]\+:\+\textbackslash{}s\texorpdfstring{$\ast$}{*}(\+[0-\/9.]\++)"{}, output)
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_acf1e4fd09f7965f961b6689a316c0c21}{pi\+\_\+match}} = re.\+search(r"{}\+PI:\+\textbackslash{}s\texorpdfstring{$\ast$}{*}(\+[0-\/9.]\++)"{}, output)
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_af2e75d77455e367762e2cae718e8d0e8}{elapsed}} = float(time\+\_\+match.\+group(1))
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_a49579011fd9bfabb7b43b9489443317d}{pi\+\_\+val}} = pi\+\_\+match.\+group(1)
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_a44721b38eb5148dd3e0d05996fea8b57}{figsize}}
+\item 
+str \doxymbox{\hyperlink{namespacebenchmark_a0ec6dc3271197de50fffd26ed780b66c}{label}} = f"{}N = \{n:,\}"{}.replace("{},"{}, "{} "{})
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_ad69f74a28c94df8d57f663b5eabd5b16}{marker}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_aef7cab357bb463aa153f5331f3f4fde7}{markersize}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_aeae87b80a9ed1f8350348c868ca933be}{True}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_a84494013b2701b76d77c836cc919fbf3}{linestyle}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_a112ea9e03ccbd4a71533f52dc24f81f2}{alpha}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_abeec2aece131b2ca559690148bdda6e6}{dpi}}
+\end{DoxyCompactItemize}
+
+
+\label{namespacebenchmark_doc-var-members}
+\Hypertarget{namespacebenchmark_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{namespacebenchmark_a112ea9e03ccbd4a71533f52dc24f81f2}\index{benchmark@{benchmark}!alpha@{alpha}}
+\index{alpha@{alpha}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{alpha}{alpha}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a112ea9e03ccbd4a71533f52dc24f81f2} 
+benchmark.\+alpha}
+
+\Hypertarget{namespacebenchmark_a17cdbd2f98096d2f12afb6aff3ed8932}\index{benchmark@{benchmark}!DIVISIONS@{DIVISIONS}}
+\index{DIVISIONS@{DIVISIONS}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{DIVISIONS}{DIVISIONS}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a17cdbd2f98096d2f12afb6aff3ed8932} 
+list benchmark.\+DIVISIONS = \+[100\+\_\+000\+\_\+000, 1\+\_\+000\+\_\+000\+\_\+000, 3\+\_\+000\+\_\+000\+\_\+000]}
+
+
+
+Lista badanych liczb podziałów (przedziałów całkowania). 
+
+\Hypertarget{namespacebenchmark_abeec2aece131b2ca559690148bdda6e6}\index{benchmark@{benchmark}!dpi@{dpi}}
+\index{dpi@{dpi}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{dpi}{dpi}}
+{\footnotesize\ttfamily \label{namespacebenchmark_abeec2aece131b2ca559690148bdda6e6} 
+benchmark.\+dpi}
+
+\Hypertarget{namespacebenchmark_af2e75d77455e367762e2cae718e8d0e8}\index{benchmark@{benchmark}!elapsed@{elapsed}}
+\index{elapsed@{elapsed}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{elapsed}{elapsed}}
+{\footnotesize\ttfamily \label{namespacebenchmark_af2e75d77455e367762e2cae718e8d0e8} 
+benchmark.\+elapsed = float(time\+\_\+match.\+group(1))}
+
+\Hypertarget{namespacebenchmark_a9e22a17a38c1ac3f192b4d23ed93cd0b}\index{benchmark@{benchmark}!EXECUTABLE@{EXECUTABLE}}
+\index{EXECUTABLE@{EXECUTABLE}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{EXECUTABLE}{EXECUTABLE}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a9e22a17a38c1ac3f192b4d23ed93cd0b} 
+str benchmark.\+EXECUTABLE = r"{}.\textbackslash{}calc\+\_\+pi.\+exe"{}}
+
+
+
+Ścieżka do pliku wykonywalnego obliczającego liczbę Pi. 
+
+\Hypertarget{namespacebenchmark_a44721b38eb5148dd3e0d05996fea8b57}\index{benchmark@{benchmark}!figsize@{figsize}}
+\index{figsize@{figsize}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{figsize}{figsize}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a44721b38eb5148dd3e0d05996fea8b57} 
+benchmark.\+figsize}
+
+\Hypertarget{namespacebenchmark_a0ec6dc3271197de50fffd26ed780b66c}\index{benchmark@{benchmark}!label@{label}}
+\index{label@{label}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{label}{label}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a0ec6dc3271197de50fffd26ed780b66c} 
+benchmark.\+label = f"{}N = \{n:,\}"{}.replace("{},"{}, "{} "{})}
+
+\Hypertarget{namespacebenchmark_a84494013b2701b76d77c836cc919fbf3}\index{benchmark@{benchmark}!linestyle@{linestyle}}
+\index{linestyle@{linestyle}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{linestyle}{linestyle}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a84494013b2701b76d77c836cc919fbf3} 
+benchmark.\+linestyle}
+
+\Hypertarget{namespacebenchmark_ad69f74a28c94df8d57f663b5eabd5b16}\index{benchmark@{benchmark}!marker@{marker}}
+\index{marker@{marker}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{marker}{marker}}
+{\footnotesize\ttfamily \label{namespacebenchmark_ad69f74a28c94df8d57f663b5eabd5b16} 
+benchmark.\+marker}
+
+\Hypertarget{namespacebenchmark_aef7cab357bb463aa153f5331f3f4fde7}\index{benchmark@{benchmark}!markersize@{markersize}}
+\index{markersize@{markersize}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{markersize}{markersize}}
+{\footnotesize\ttfamily \label{namespacebenchmark_aef7cab357bb463aa153f5331f3f4fde7} 
+benchmark.\+markersize}
+
+\Hypertarget{namespacebenchmark_a602091cfc43d96f7c27546b8ac83424b}\index{benchmark@{benchmark}!newline@{newline}}
+\index{newline@{newline}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{newline}{newline}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a602091cfc43d96f7c27546b8ac83424b} 
+benchmark.\+newline}
+
+\Hypertarget{namespacebenchmark_a6afa5d1e4d0c886104226440e8699c9e}\index{benchmark@{benchmark}!output@{output}}
+\index{output@{output}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{output}{output}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a6afa5d1e4d0c886104226440e8699c9e} 
+benchmark.\+output = proc.\+stdout}
+
+\Hypertarget{namespacebenchmark_acf1e4fd09f7965f961b6689a316c0c21}\index{benchmark@{benchmark}!pi\_match@{pi\_match}}
+\index{pi\_match@{pi\_match}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{pi\_match}{pi\_match}}
+{\footnotesize\ttfamily \label{namespacebenchmark_acf1e4fd09f7965f961b6689a316c0c21} 
+benchmark.\+pi\+\_\+match = re.\+search(r"{}\+PI:\+\textbackslash{}s\texorpdfstring{$\ast$}{*}(\+[0-\/9.]\++)"{}, output)}
+
+\Hypertarget{namespacebenchmark_a49579011fd9bfabb7b43b9489443317d}\index{benchmark@{benchmark}!pi\_val@{pi\_val}}
+\index{pi\_val@{pi\_val}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{pi\_val}{pi\_val}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a49579011fd9bfabb7b43b9489443317d} 
+benchmark.\+pi\+\_\+val = pi\+\_\+match.\+group(1)}
+
+\Hypertarget{namespacebenchmark_ad5a4ee67d59b4c8a567f794f161e474e}\index{benchmark@{benchmark}!proc@{proc}}
+\index{proc@{proc}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{proc}{proc}}
+{\footnotesize\ttfamily \label{namespacebenchmark_ad5a4ee67d59b4c8a567f794f161e474e} 
+benchmark.\+proc}
+
+{\bfseries Initial value:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \ subprocess.run(}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ [EXECUTABLE,\ str(n),\ str(t)],}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ capture\_output=\textcolor{keyword}{True},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ text=\textcolor{keyword}{True}}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ )}
+
+\end{DoxyCode}
+\Hypertarget{namespacebenchmark_a562b09e29ef75ff9d31bb1dc397eae62}\index{benchmark@{benchmark}!results@{results}}
+\index{results@{results}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{results}{results}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a562b09e29ef75ff9d31bb1dc397eae62} 
+dict benchmark.\+results = \{\}}
+
+
+
+Słownik przechowujący zmierzone czasy wykonania dla każdej liczby podziałów. 
+
+Kluczem jest liczba podziałów (int), a wartością lista czasów w sekundach (list\+[float \texorpdfstring{$\vert$}{|} None]). \Hypertarget{namespacebenchmark_a200781ff4de0c39290b64c8229ef1446}\index{benchmark@{benchmark}!THREADS@{THREADS}}
+\index{THREADS@{THREADS}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{THREADS}{THREADS}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a200781ff4de0c39290b64c8229ef1446} 
+benchmark.\+THREADS = list(range(1, 51))}
+
+
+
+Lista testowanych liczb wątków (od 1 do 50). 
+
+\Hypertarget{namespacebenchmark_acf47b316c4258e7cd210859f0e758717}\index{benchmark@{benchmark}!time\_match@{time\_match}}
+\index{time\_match@{time\_match}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{time\_match}{time\_match}}
+{\footnotesize\ttfamily \label{namespacebenchmark_acf47b316c4258e7cd210859f0e758717} 
+benchmark.\+time\+\_\+match = re.\+search(r"{}\+Czas \textbackslash{}\+[s\textbackslash{}]\+:\+\textbackslash{}s\texorpdfstring{$\ast$}{*}(\+[0-\/9.]\++)"{}, output)}
+
+\Hypertarget{namespacebenchmark_a37d0aadaa2f60bfb3f7262db942583a7}\index{benchmark@{benchmark}!times@{times}}
+\index{times@{times}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{times}{times}}
+{\footnotesize\ttfamily \label{namespacebenchmark_a37d0aadaa2f60bfb3f7262db942583a7} 
+benchmark.\+times = \+[$\,$]}
+
+\Hypertarget{namespacebenchmark_aeae87b80a9ed1f8350348c868ca933be}\index{benchmark@{benchmark}!True@{True}}
+\index{True@{True}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{True}{True}}
+{\footnotesize\ttfamily \label{namespacebenchmark_aeae87b80a9ed1f8350348c868ca933be} 
+benchmark.\+True}
+
+\Hypertarget{namespacebenchmark_ab7444d080d4727ea17a30a0ad9b86890}\index{benchmark@{benchmark}!writer@{writer}}
+\index{writer@{writer}!benchmark@{benchmark}}
+\doxysubsubsection{\texorpdfstring{writer}{writer}}
+{\footnotesize\ttfamily \label{namespacebenchmark_ab7444d080d4727ea17a30a0ad9b86890} 
+benchmark.\+writer = csv.\+writer(csvfile)}
+

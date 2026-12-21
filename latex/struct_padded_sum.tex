@@ -1,0 +1,37 @@
+\doxysection{Padded\+Sum Struct Reference}
+\hypertarget{struct_padded_sum}{}\label{struct_padded_sum}\index{PaddedSum@{PaddedSum}}
+
+
+Struktura przechowująca sumę częściową z wyrównaniem do rozmiaru linii pamięci podręcznej.  
+
+
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+double \doxymbox{\hyperlink{struct_padded_sum_adb292ed22633c807bfe098d2706ce1df}{value}} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Częściowa suma obliczona przez pojedynczy wątek. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Struktura przechowująca sumę częściową z wyrównaniem do rozmiaru linii pamięci podręcznej. 
+
+Zastosowanie {\ttfamily alignas(std::\+hardware\+\_\+destructive\+\_\+interference\+\_\+size)} gwarantuje, że sąsiednie elementy w wektorze nie trafią do tej samej linii cache, co eliminuje zjawisko fałszywego współdzielenia (false sharing) podczas zapisu wyników przez różne wątki. 
+
+\label{struct_padded_sum_doc-variable-members}
+\Hypertarget{struct_padded_sum_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{struct_padded_sum_adb292ed22633c807bfe098d2706ce1df}\index{PaddedSum@{PaddedSum}!value@{value}}
+\index{value@{value}!PaddedSum@{PaddedSum}}
+\doxysubsubsection{\texorpdfstring{value}{value}}
+{\footnotesize\ttfamily \label{struct_padded_sum_adb292ed22633c807bfe098d2706ce1df} 
+double Padded\+Sum::\+value = 0.\+0}
+
+
+
+Częściowa suma obliczona przez pojedynczy wątek. 
+
+
+
+The documentation for this struct was generated from the following file:\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{main_8cpp}{main.\+cpp}}\end{DoxyCompactItemize}

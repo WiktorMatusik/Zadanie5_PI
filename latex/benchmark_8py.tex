@@ -1,0 +1,52 @@
+\doxysection{benchmark.\+py File Reference}
+\hypertarget{benchmark_8py}{}\label{benchmark_8py}\index{benchmark.py@{benchmark.py}}
+\doxysubsubsection*{Namespaces}
+\begin{DoxyCompactItemize}
+\item 
+namespace \doxymbox{\hyperlink{namespacebenchmark}{benchmark}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+str \doxymbox{\hyperlink{namespacebenchmark_a9e22a17a38c1ac3f192b4d23ed93cd0b}{benchmark.\+EXECUTABLE}} = r"{}.\textbackslash{}calc\+\_\+pi.\+exe"{}
+\begin{DoxyCompactList}\small\item\em Ścieżka do pliku wykonywalnego obliczającego liczbę Pi. \end{DoxyCompactList}\item 
+list \doxymbox{\hyperlink{namespacebenchmark_a17cdbd2f98096d2f12afb6aff3ed8932}{benchmark.\+DIVISIONS}} = \+[100\+\_\+000\+\_\+000, 1\+\_\+000\+\_\+000\+\_\+000, 3\+\_\+000\+\_\+000\+\_\+000]
+\begin{DoxyCompactList}\small\item\em Lista badanych liczb podziałów (przedziałów całkowania). \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{namespacebenchmark_a200781ff4de0c39290b64c8229ef1446}{benchmark.\+THREADS}} = list(range(1, 51))
+\begin{DoxyCompactList}\small\item\em Lista testowanych liczb wątków (od 1 do 50). \end{DoxyCompactList}\item 
+dict \doxymbox{\hyperlink{namespacebenchmark_a562b09e29ef75ff9d31bb1dc397eae62}{benchmark.\+results}} = \{\}
+\begin{DoxyCompactList}\small\item\em Słownik przechowujący zmierzone czasy wykonania dla każdej liczby podziałów. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{namespacebenchmark_a602091cfc43d96f7c27546b8ac83424b}{benchmark.\+newline}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_ab7444d080d4727ea17a30a0ad9b86890}{benchmark.\+writer}} = csv.\+writer(csvfile)
+\item 
+list \doxymbox{\hyperlink{namespacebenchmark_a37d0aadaa2f60bfb3f7262db942583a7}{benchmark.\+times}} = \+[$\,$]
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_ad5a4ee67d59b4c8a567f794f161e474e}{benchmark.\+proc}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_a6afa5d1e4d0c886104226440e8699c9e}{benchmark.\+output}} = proc.\+stdout
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_acf47b316c4258e7cd210859f0e758717}{benchmark.\+time\+\_\+match}} = re.\+search(r"{}\+Czas \textbackslash{}\+[s\textbackslash{}]\+:\+\textbackslash{}s\texorpdfstring{$\ast$}{*}(\+[0-\/9.]\++)"{}, output)
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_acf1e4fd09f7965f961b6689a316c0c21}{benchmark.\+pi\+\_\+match}} = re.\+search(r"{}\+PI:\+\textbackslash{}s\texorpdfstring{$\ast$}{*}(\+[0-\/9.]\++)"{}, output)
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_af2e75d77455e367762e2cae718e8d0e8}{benchmark.\+elapsed}} = float(time\+\_\+match.\+group(1))
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_a49579011fd9bfabb7b43b9489443317d}{benchmark.\+pi\+\_\+val}} = pi\+\_\+match.\+group(1)
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_a44721b38eb5148dd3e0d05996fea8b57}{benchmark.\+figsize}}
+\item 
+str \doxymbox{\hyperlink{namespacebenchmark_a0ec6dc3271197de50fffd26ed780b66c}{benchmark.\+label}} = f"{}N = \{n:,\}"{}.replace("{},"{}, "{} "{})
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_ad69f74a28c94df8d57f663b5eabd5b16}{benchmark.\+marker}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_aef7cab357bb463aa153f5331f3f4fde7}{benchmark.\+markersize}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_aeae87b80a9ed1f8350348c868ca933be}{benchmark.\+True}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_a84494013b2701b76d77c836cc919fbf3}{benchmark.\+linestyle}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_a112ea9e03ccbd4a71533f52dc24f81f2}{benchmark.\+alpha}}
+\item 
+\doxymbox{\hyperlink{namespacebenchmark_abeec2aece131b2ca559690148bdda6e6}{benchmark.\+dpi}}
+\end{DoxyCompactItemize}

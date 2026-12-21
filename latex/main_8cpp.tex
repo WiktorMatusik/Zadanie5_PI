@@ -1,0 +1,75 @@
+\doxysection{main.\+cpp File Reference}
+\hypertarget{main_8cpp}{}\label{main_8cpp}\index{main.cpp@{main.cpp}}
+
+
+Obliczanie przyblizonej wartosci liczby PI metoda calkowania numerycznego z uzyciem wielowatkowosci.  
+
+
+{\ttfamily \+\#include $<$iostream$>$}\newline
+{\ttfamily \+\#include $<$vector$>$}\newline
+{\ttfamily \+\#include $<$thread$>$}\newline
+{\ttfamily \+\#include $<$chrono$>$}\newline
+{\ttfamily \+\#include $<$iomanip$>$}\newline
+{\ttfamily \+\#include $<$numeric$>$}\newline
+{\ttfamily \+\#include $<$stdexcept$>$}\newline
+{\ttfamily \+\#include $<$new$>$}\newline
+{\ttfamily \+\#include $<$algorithm$>$}\newline
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{struct_padded_sum}{Padded\+Sum}}
+\begin{DoxyCompactList}\small\item\em Struktura przechowująca sumę częściową z wyrównaniem do rozmiaru linii pamięci podręcznej. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \doxymbox{\hyperlink{main_8cpp_a0ddf1224851353fc92bfbff6f499fa97}{main}} (int argc, char \texorpdfstring{$\ast$}{*}argv\+[$\,$]\+)
+\begin{DoxyCompactList}\small\item\em Główna funkcja programu. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Obliczanie przyblizonej wartosci liczby PI metoda calkowania numerycznego z uzyciem wielowatkowosci. 
+
+
+
+\label{main_8cpp_doc-func-members}
+\Hypertarget{main_8cpp_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{main_8cpp_a0ddf1224851353fc92bfbff6f499fa97}\index{main.cpp@{main.cpp}!main@{main}}
+\index{main@{main}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily \label{main_8cpp_a0ddf1224851353fc92bfbff6f499fa97} 
+int main (\begin{DoxyParamCaption}\item[{int}]{argc}{, }\item[{char \texorpdfstring{$\ast$}{*}}]{argv}{\+[$\,$]}\end{DoxyParamCaption})}
+
+
+
+Główna funkcja programu. 
+
+Parsuje argumenty wiersza poleceń, weryfikuje ich poprawność, uruchamia wątki robocze do obliczenia całki numerycznej z funkcji $ f(x) = \frac{4}{1 + x^2} $ na przedziale \+[0, 1], agreguje wyniki oraz mierzy całkowity czas wykonania.
+
+
+\begin{DoxyParams}{Parameters}
+{\em argc} & Liczba argumentów przekazanych do programu (oczekiwane: 3). \\
+\hline
+{\em argv} & Tablica ciągów znaków z argumentami:
+\begin{DoxyItemize}
+\item {\ttfamily argv\+[1]}: liczba podziałów (przedziałów całkowania), liczba całkowita \texorpdfstring{$>$}{>} 0.
+\item {\ttfamily argv\+[2]}: liczba wątków roboczych, liczba całkowita \texorpdfstring{$>$}{>} 0 (nieprzekraczająca 4 \texorpdfstring{$\ast$}{*} liczba wątków sprzętowych). 
+\end{DoxyItemize}\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Kod zakończenia programu: {\ttfamily 0} w przypadku powodzenia, {\ttfamily 1} w przypadku błędu. 
+\end{DoxyReturn}
+\texorpdfstring{$<$}{<} Wektor wyników częściowych bez zjawiska false sharing.
+
+\texorpdfstring{$<$}{<} Wektor zarządzający wątkami roboczymi.
+
+Funkcja lambda wykonywana przez każdy wątek roboczy.
+
+Oblicza zakres indeksów przypisany do danego wątku, sumuje wartości funkcji podcałkowej w lokalnej zmiennej rejestrowej i zapisuje wynik końcowy do dedykowanego elementu wektora {\ttfamily partial}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em tid} & Identyfikator wątku (od {\ttfamily 0} do {\ttfamily num\+\_\+threads -\/ 1}).\\
+\hline
+\end{DoxyParams}

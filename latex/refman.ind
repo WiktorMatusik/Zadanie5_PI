@@ -1,0 +1,122 @@
+\begin{theindex}
+
+  \item {alpha}
+    \subitem {benchmark}, \hyperpage{7}
+
+  \indexspace
+
+  \item {benchmark}, \hyperpage{7}
+    \subitem {alpha}, \hyperpage{7}
+    \subitem {DIVISIONS}, \hyperpage{7}
+    \subitem {dpi}, \hyperpage{8}
+    \subitem {elapsed}, \hyperpage{8}
+    \subitem {EXECUTABLE}, \hyperpage{8}
+    \subitem {figsize}, \hyperpage{8}
+    \subitem {label}, \hyperpage{8}
+    \subitem {linestyle}, \hyperpage{8}
+    \subitem {marker}, \hyperpage{8}
+    \subitem {markersize}, \hyperpage{8}
+    \subitem {newline}, \hyperpage{8}
+    \subitem {output}, \hyperpage{9}
+    \subitem {pi\_match}, \hyperpage{9}
+    \subitem {pi\_val}, \hyperpage{9}
+    \subitem {proc}, \hyperpage{9}
+    \subitem {results}, \hyperpage{9}
+    \subitem {THREADS}, \hyperpage{9}
+    \subitem {time\_match}, \hyperpage{9}
+    \subitem {times}, \hyperpage{9}
+    \subitem {True}, \hyperpage{9}
+    \subitem {writer}, \hyperpage{9}
+  \item {benchmark.py}, \hyperpage{13}
+
+  \indexspace
+
+  \item {DIVISIONS}
+    \subitem {benchmark}, \hyperpage{7}
+  \item {dpi}
+    \subitem {benchmark}, \hyperpage{8}
+
+  \indexspace
+
+  \item {elapsed}
+    \subitem {benchmark}, \hyperpage{8}
+  \item {EXECUTABLE}
+    \subitem {benchmark}, \hyperpage{8}
+
+  \indexspace
+
+  \item {figsize}
+    \subitem {benchmark}, \hyperpage{8}
+
+  \indexspace
+
+  \item {label}
+    \subitem {benchmark}, \hyperpage{8}
+  \item {linestyle}
+    \subitem {benchmark}, \hyperpage{8}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{14}
+    \subitem {starymain.cpp}, \hyperpage{16}
+  \item {main.cpp}, \hyperpage{14}
+    \subitem {main}, \hyperpage{14}
+  \item {marker}
+    \subitem {benchmark}, \hyperpage{8}
+  \item {markersize}
+    \subitem {benchmark}, \hyperpage{8}
+
+  \indexspace
+
+  \item {newline}
+    \subitem {benchmark}, \hyperpage{8}
+
+  \indexspace
+
+  \item {output}
+    \subitem {benchmark}, \hyperpage{9}
+
+  \indexspace
+
+  \item {PaddedSum}, \hyperpage{11}
+    \subitem {value}, \hyperpage{11}
+  \item {pi\_match}
+    \subitem {benchmark}, \hyperpage{9}
+  \item {pi\_val}
+    \subitem {benchmark}, \hyperpage{9}
+  \item {proc}
+    \subitem {benchmark}, \hyperpage{9}
+
+  \indexspace
+
+  \item {results}
+    \subitem {benchmark}, \hyperpage{9}
+
+  \indexspace
+
+  \item {starymain.cpp}, \hyperpage{15}
+    \subitem {main}, \hyperpage{16}
+
+  \indexspace
+
+  \item {THREADS}
+    \subitem {benchmark}, \hyperpage{9}
+  \item {time\_match}
+    \subitem {benchmark}, \hyperpage{9}
+  \item {times}
+    \subitem {benchmark}, \hyperpage{9}
+  \item {True}
+    \subitem {benchmark}, \hyperpage{9}
+
+  \indexspace
+
+  \item {value}
+    \subitem {PaddedSum}, \hyperpage{11}
+
+  \indexspace
+
+  \item {writer}
+    \subitem {benchmark}, \hyperpage{9}
+
+\end{theindex}
