@@ -1,13 +1,30 @@
+## @file benchmark_pi.py
+#  @brief Skrypt do uruchamiania testów wydajnościowych programu obliczającego liczbę Pi.
+#
+#  Skrypt automatycznie uruchamia plik wykonywalny C++ dla różnych liczb podziałów
+#  całkowania oraz różnej liczby wątków. Zapisuje zmierzone czasy wykonania i obliczone
+#  wartości Pi do pliku CSV, a następnie generuje wykres zależności czasu od liczby wątków.
+
 import subprocess
 import re
 import csv
 import matplotlib.pyplot as plt
 
-# Konfiguracja
+## @var EXECUTABLE
+#  @brief Ścieżka do pliku wykonywalnego obliczającego liczbę Pi.
 EXECUTABLE = r".\calc_pi.exe"  # Na Windows zmien na "calc_pi.exe"
+
+## @var DIVISIONS
+#  @brief Lista badanych liczb podziałów (przedziałów całkowania).
 DIVISIONS = [100_000_000, 1_000_000_000, 3_000_000_000]
+
+## @var THREADS
+#  @brief Lista testowanych liczb wątków (od 1 do 50).
 THREADS = list(range(1, 51))
 
+## @var results
+#  @brief Słownik przechowujący zmierzone czasy wykonania dla każdej liczby podziałów.
+#  Kluczem jest liczba podziałów (int), a wartością lista czasów w sekundach (list[float | None]).
 results = {}
 
 with open("wyniki.csv", "w", newline="") as csvfile:
@@ -39,7 +56,7 @@ with open("wyniki.csv", "w", newline="") as csvfile:
 
         results[n] = times
 
-# Rysowanie wykresu
+# Rysowanie wykresu zależności czasu obliczeń od liczby wątków
 plt.figure(figsize=(10, 6))
 for n, times in results.items():
     label = f"N = {n:,}".replace(",", " ")
